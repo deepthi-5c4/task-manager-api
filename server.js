@@ -17,6 +17,7 @@ mongoose
 
 // Routes
 app.use("/api/tasks", require("./routes/taskRoutes"));
+app.use("/api/auth", require("./routes/authRoutes"));
 
 app.get("/", (req, res) => {
   res.send("Task Manager API Running...");
